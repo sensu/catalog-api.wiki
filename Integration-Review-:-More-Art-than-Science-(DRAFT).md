@@ -8,3 +8,11 @@
 ```
 catalog-api catalog server --repo-dir ${CATALOG_REPO_DIR} --watch
 ```
+1. configure local sensu-backend to use catalog-api served locally
+1. login to local sensu-backend web-ui and navigate to catalog
+
+## Integration Review Checklist
+### Can you search for it in the Catalog?
+### Form Walk through
+### Install
+### Post-Install 
