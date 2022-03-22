@@ -32,6 +32,7 @@ spec:
 2. searchable by tags?
 3. searchable by provider?
 4. searchable by class?
+5. Should not include secrets! Use env-vars questions instead
 5. All links in readme work?
 6. Changelog entries look good?
 
